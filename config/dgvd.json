@@ -1,0 +1,15 @@
+{
+  "build": "g5mw-0fed93",
+  "stack": [
+    "typescript",
+    "bash"
+  ],
+  "flags": {
+    "auto-loot": false,
+    "map-markers": false,
+    "survival-tools": false,
+    "external-tool": true,
+    "cheat-alternative": true
+  },
+  "revision": 669
+}
