@@ -1,0 +1,6 @@
+# g5mw-0fed93
+*.log
+.DS_Store
+*.out
+node_modules/
+*.tsbuildinfo
